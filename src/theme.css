@@ -1,0 +1,30 @@
+/* Paleta inspirada en los colores oficiales del Mundial 2026. */
+:root {
+  --wc-red: #c8102e;
+  --wc-red-dark: #6e1423;
+  --wc-blue: #0072ce;
+  --wc-blue-light: #7fc8f8;
+  --wc-green: #00843d;
+  --wc-green-dark: #013a2e;
+  --wc-orange: #ff6b35;
+  --wc-gold: #c9a227;
+  --wc-cream: #f5efe0;
+
+  /* Acento primario de toda la app (botones, tabs/tarjetas activas). Las
+     variables --accent-color/--accent-bg de Dashboard del Fanático son
+     independientes de esta y siguen repintándose dinámicamente por JS
+     según el equipo elegido; esta es solo la base del resto del layout. */
+  --wc-accent: var(--wc-blue);
+  --wc-accent-bg: rgba(0, 114, 206, 0.08);
+}
+
+body {
+  background: var(--wc-cream);
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--wc-green);
+  outline-offset: 2px;
+}

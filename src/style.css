@@ -1,0 +1,386 @@
+.flag-icon {
+  width: 24px;
+  height: auto;
+  vertical-align: middle;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+.app-nav {
+  display: flex;
+  gap: 8px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #ddd;
+  font-family: system-ui, sans-serif;
+}
+
+.app-nav__tab {
+  padding: 8px 16px;
+  border: 2px solid #ddd;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.app-nav__tab.is-active {
+  border-color: var(--wc-accent);
+  background: var(--wc-accent-bg);
+  font-weight: 600;
+}
+
+.tour-sedes,
+.matriz-grupos,
+.agenda-simultanea,
+.dashboard-fanatico,
+.timeline-infinito {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+}
+
+.tour-sedes__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 16px 0 32px;
+}
+
+.tour-sedes__card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  text-align: left;
+}
+
+.tour-sedes__card.is-active {
+  border-color: var(--wc-accent);
+  background: var(--wc-accent-bg);
+}
+
+.tour-sedes__games {
+  border-top: 1px solid #ddd;
+  padding-top: 16px;
+}
+
+.tour-sedes__game-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tour-sedes__game {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.tour-sedes__error {
+  color: var(--wc-red);
+}
+
+.tour-sedes__retry-countdown {
+  color: var(--wc-red-dark);
+  font-weight: 600;
+}
+
+.tour-sedes__stale-badge {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 107, 53, 0.15);
+  color: var(--wc-red-dark);
+  font-size: 12px;
+}
+
+.matriz-grupos__notice {
+  min-height: 20px;
+  color: var(--wc-red-dark);
+  font-size: 13px;
+}
+
+.matriz-grupos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.matriz-grupos__group h2 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.matriz-grupos__table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+}
+
+.matriz-grupos__table th,
+.matriz-grupos__table td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: center;
+}
+
+.matriz-grupos__table th {
+  background: var(--wc-accent-bg);
+}
+
+.matriz-grupos__cell--diagonal {
+  background: #eee;
+  color: #999;
+}
+
+.matriz-grupos__cell--pending {
+  color: #999;
+}
+
+.matriz-grupos__cell--played {
+  font-weight: 600;
+  background: rgba(201, 162, 39, 0.18);
+  color: var(--wc-gold);
+}
+
+.matriz-grupos__error {
+  color: var(--wc-red);
+}
+
+.agenda-simultanea__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.agenda-simultanea__nav button {
+  padding: 8px 14px;
+  border: 2px solid var(--wc-accent);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--wc-accent);
+  cursor: pointer;
+}
+
+.agenda-simultanea__nav button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.agenda-simultanea__notice {
+  min-height: 20px;
+  text-align: center;
+  color: var(--wc-red-dark);
+  font-size: 13px;
+}
+
+.agenda-simultanea__columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.agenda-simultanea__column {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.agenda-simultanea__time {
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.agenda-simultanea__match {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.agenda-simultanea__match strong {
+  color: var(--wc-gold);
+  font-size: 18px;
+}
+
+.agenda-simultanea__error {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--wc-red);
+}
+
+.skeleton-column {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 4px;
+  background: #e5e4e7;
+  animation: skeleton-pulse 1.2s ease-in-out infinite;
+}
+
+.skeleton-line--title {
+  width: 60%;
+  height: 10px;
+}
+
+.skeleton-line--short {
+  width: 40%;
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.dashboard-fanatico {
+  /* Valor por defecto antes de elegir un equipo. En cuanto el usuario
+     selecciona uno, JS repinta estas mismas variables con
+     element.style.setProperty(...) según el color de ese equipo — el
+     estilo inline siempre gana sobre esta regla, así que la lógica
+     dinámica queda intacta. */
+  --accent-color: var(--wc-blue);
+  --accent-bg: var(--wc-accent-bg);
+}
+
+.dashboard-fanatico__selector-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.dashboard-fanatico__selector-row #dashboard-fanatico-flag-preview .flag-icon {
+  width: 28px;
+  margin-right: 0;
+}
+
+.dashboard-fanatico__selector-row select {
+  padding: 6px 10px;
+  border: 2px solid var(--accent-color);
+  border-radius: 6px;
+}
+
+.dashboard-fanatico__notice {
+  min-height: 20px;
+  color: var(--wc-red-dark);
+  font-size: 13px;
+}
+
+.dashboard-fanatico__team-name {
+  color: var(--accent-color);
+}
+
+.dashboard-fanatico__standing {
+  border: 2px solid var(--accent-color);
+  background: var(--accent-bg);
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.dashboard-fanatico__standing h2 {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.dashboard-fanatico__standing p {
+  margin: 0;
+}
+
+.dashboard-fanatico__game-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-fanatico__game-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.dashboard-fanatico__game-date {
+  color: #999;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.dashboard-fanatico__empty {
+  color: #666;
+}
+
+.dashboard-fanatico__error {
+  color: var(--wc-red);
+}
+
+.timeline-infinito__list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.timeline-infinito__item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.timeline-infinito__date {
+  color: #999;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.timeline-infinito__sentinel {
+  height: 1px;
+}
+
+.timeline-infinito__loading {
+  color: #666;
+}
+
+.timeline-infinito__error {
+  color: var(--wc-red);
+  margin-bottom: 8px;
+}
+
+.timeline-infinito__retry {
+  padding: 8px 16px;
+  border: 2px solid var(--wc-accent);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--wc-accent);
+  cursor: pointer;
+}
+
+.timeline-infinito__stale-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 107, 53, 0.15);
+  color: var(--wc-red-dark);
+  font-size: 12px;
+}
